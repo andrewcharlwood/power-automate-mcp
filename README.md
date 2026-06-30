@@ -1,6 +1,6 @@
 # power-automate-mcp
 
-An MCP server for **Microsoft Power Automate** (cloud flows), driven entirely by the Azure CLI (`az rest`). It is the Power Automate sibling of `microsoft-planner-mcp` and uses the same `azRest` pattern.
+An MCP server for **Microsoft Power Automate** (cloud flows), driven entirely by the Azure CLI (`az rest`). It is the Power Automate sibling of [`microsoft-planner-mcp`](https://github.com/vyente-ruffin/microsoft-planner-mcp/) and uses the same `azRest` pattern.
 
 ## Why `az rest`?
 
